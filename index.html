@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHUBHCRTEAM - Official Telegram Channel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: radial-gradient(circle at top, #13203c, #070b14);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 24px;
+            max-width: 430px;
+            width: 100%;
+            padding: 36px 26px;
+            text-align: center;
+            box-shadow: 0 25px 55px rgba(0, 0, 0, 0.7), 0 0 30px rgba(34, 158, 217, 0.15);
+        }
+        .logo-wrapper {
+            width: 115px;
+            height: 115px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            border: 3px solid #38bdf8;
+            box-shadow: 0 0 28px rgba(56, 189, 248, 0.45);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0a101f;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(250, 204, 21, 0.15);
+            color: #facc15;
+            border: 1px solid rgba(250, 204, 21, 0.35);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 14px;
+            letter-spacing: 0.3px;
+        }
+        h1 {
+            font-size: 26px;
+            margin-bottom: 10px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            background: linear-gradient(90deg, #ffffff, #bae6fd);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        p.desc {
+            color: #cbd5e1;
+            font-size: 15px;
+            line-height: 1.55;
+            margin-bottom: 24px;
+        }
+        .features {
+            text-align: left;
+            background: rgba(0, 0, 0, 0.35);
+            padding: 18px 20px;
+            border-radius: 16px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .features li {
+            list-style: none;
+            font-size: 14px;
+            color: #f1f5f9;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+        .features li:last-child {
+            margin-bottom: 0;
+        }
+        .features li::before {
+            content: "✔";
+            color: #22c55e;
+            font-weight: bold;
+            margin-right: 11px;
+            font-size: 15px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background: linear-gradient(135deg, #229ED9, #0284c7);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 14px;
+            font-size: 17px;
+            font-weight: 700;
+            transition: all 0.25s ease;
+            box-shadow: 0 10px 25px rgba(34, 158, 217, 0.45);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(34, 158, 217, 0.65);
+            background: linear-gradient(135deg, #29a9e6, #0369a1);
+        }
+        .footer-note {
+            margin-top: 18px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Custom Money Earning & Rocket Logo -->
+        <div class="logo-wrapper">
+            <svg width="115" height="115" viewBox="0 0 120 120" xmlns="http://w3.org">
+                <defs>
+                    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0a101f"/>
+                        <stop offset="100%" stop-color="#172554"/>
+                    </linearGradient>
+                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fef08a"/>
+                        <stop offset="50%" stop-color="#f59e0b"/>
+                        <stop offset="100%" stop-color="#b45309"/>
+                    </linearGradient>
+                    <linearGradient id="cyanGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#0284c7"/>
+                        <stop offset="100%" stop-color="#38bdf8"/>
+                    </linearGradient>
+                </defs>
+                <rect width="120" height="120" fill="url(#bgGrad)"/>
+                <!-- Glowing Ring -->
+                <circle cx="60" cy="60" r="46" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" opacity="0.7"/>
+                <!-- Growth Bars -->
+                <rect x="30" y="66" width="10" height="22" rx="2" fill="url(#cyanGrad)" opacity="0.8"/>
+                <rect x="45" y="54" width="10" height="34" rx="2" fill="url(#cyanGrad)"/>
+                <rect x="75" y="42" width="10" height="46" rx="2" fill="url(#goldGrad)"/>
+                <!-- Rocket Body -->
+                <path d="M60 22 C68 35, 70 50, 70 64 L50 64 C50 50, 52 35, 60 22 Z" fill="url(#cyanGrad)"/>
+                <path d="M50 54 L40 66 L50 64 Z" fill="#38bdf8"/>
+                <path d="M70 54 L80 66 L70 64 Z" fill="#38bdf8"/>
+                <!-- Rocket Flame -->
+                <path d="M54 65 L60 80 L66 65 Z" fill="#facc15"/>
+                <!-- Gold Coin with Rupee Symbol -->
+                <circle cx="60" cy="52" r="15" fill="url(#goldGrad)" stroke="#0a101f" stroke-width="2.5"/>
+                <text x="60" y="58" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#0a101f" text-anchor="middle">₹</text>
+            </svg>
+        </div>
+        
+        <div class="badge">💰 Verified Earning Community</div>
+        
+        <h1>SHUBHCRTEAM 🔥🚀</h1>
+        
+        <p class="desc">
+            Unlock daily online earning opportunities, smart income strategies, and exclusive updates directly on our official Telegram channel.
+        </p>
+
+        <ul class="features">
+            <li>Daily Verified Online Earning Updates</li>
+            <li>Step-by-Step Guides & Smart Tips</li>
+            <li>Direct Support & Active Community</li>
+        </ul>
+
+        <a href="https://t.me/agentsworksupport" target="_blank" class="btn">
+            🚀 Join Telegram Channel Now
+        </a>
+
+        <div class="footer-note">
+            100% Free to Join • Instant Access
+        </div>
+    </div>
+
+</body>
+</html>
